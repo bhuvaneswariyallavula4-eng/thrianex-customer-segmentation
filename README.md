@@ -35,16 +35,15 @@ The dashboard is developed using Streamlit and Plotly for interactive data analy
 
 ### 1. Main Dashboard
 
-![Main Dashboard](screenshots/dashboard-main.png)
+![Main Dashboard](dashboard-main.png)
 
 ### 2. Customer Segmentation Analysis
 
-![Customer Segmentation Analysis](screenshots/customer-segmentation-analysis.png)
+![Customer Segmentation Analysis](customer-segmentation-analysis.png)
 
 ### 3. Segment Profiles and Business Insights
 
-![Segment Profiles and Business Insights](screenshots/segment-profiles-insights-details.png)
-
+![Segment Profiles and Business Insights](segment-profiles-insights-details.png)
 ## Technologies Used
 
 - Python
