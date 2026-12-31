@@ -33,6 +33,8 @@ The dashboard is developed using Streamlit and Plotly for interactive data analy
 
 ## Dashboard Screenshots
 
+## Dashboard Screenshots
+
 ### 1. Main Dashboard
 
 ![Main Dashboard](dashboard-main.png)
